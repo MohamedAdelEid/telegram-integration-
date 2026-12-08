@@ -1,0 +1,32 @@
+{
+  "name": "mmc-telegram-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent Telegram transport for MMC Doc",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "check": "node dist/main.js --check",
+    "enroll": "node dist/operators.js enroll",
+    "revoke": "node dist/operators.js revoke",
+    "test": "npm run build && node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.6.3",
+    "@nestjs/core": "^12.6.3",
+    "dotenv": "^18.0.10",
+    "grammy": "^1.48.0",
+    "libsodium-wrappers": "^0.8.4",
+    "mysql2": "^3.26.1",
+    "pusher": "^5.3.4",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "5.9"
+  }
+}
